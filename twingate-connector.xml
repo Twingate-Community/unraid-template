@@ -13,7 +13,7 @@
   <Category>Security: Network:VPN</Category>
   <WebUI>https://auth.twingate.com/signin</WebUI>
   <TemplateURL>https://github.com/Twingate-Community/unraid-template/twingate-connector.xml</TemplateURL>
-  <Icon>https://www.twingate.com/assets/logo_dark.png</Icon>
+  <Icon>https://raw.githubusercontent.com/Twingate-Community/unraid-template/main/images/twingate-connector-icon.png</Icon>
   <ExtraParams/>
   <PostArgs/>
   <CPUset/>
